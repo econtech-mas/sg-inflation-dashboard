@@ -1,26 +1,26 @@
 {
   "ok": true,
-  "date": "2026-12-01",
-  "generated_at_utc": "2026-12-01T00:38:21+00:00",
+  "date": "2026-12-02",
+  "generated_at_utc": "2026-12-02T00:34:44+00:00",
   "problems": [],
   "counts": {
     "fairprice.com.sg": {
-      "today": 64837,
+      "today": 63505,
       "recent_median": 64974.0,
-      "last_date": "2026-12-01"
+      "last_date": "2026-12-02"
     },
     "coldstorage.com.sg": {
-      "today": 10640,
+      "today": 10638,
       "recent_median": 10638.0,
-      "last_date": "2026-12-01"
+      "last_date": "2026-12-02"
     },
     "shengsiong.com.sg": {
-      "today": 7822,
-      "recent_median": 7754.5,
-      "last_date": "2026-12-01"
+      "today": 7844,
+      "recent_median": 7795.5,
+      "last_date": "2026-12-02"
     }
   },
-  "disk_free_gb": 19.3,
+  "disk_free_gb": 18.9,
   "dashboard_age_hours": 0.0,
   "proxy_ok": true
 }
